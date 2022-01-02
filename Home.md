@@ -5,4 +5,5 @@
   - 현실적인 더미데이터를 응답하는 모킹 HTTP API 만들기 (프론트 작업해야 하는데 서버 API가 아직 안 나왔다고요? 걱정 마세요!)
   - [setState를 Promise로 비동기 처리 한 이유](https://github.com/prgrms-web-devcourse/Team_BbungCles_Devnity_FE/pull/113#discussion_r771034448)
   - 이모션 클래스이름 휴먼 리더블하게 바꾸는 방법 (feat. babel, webpack, typescript, emotion)
+  - 데브니티 회고 with Jamboard
 
