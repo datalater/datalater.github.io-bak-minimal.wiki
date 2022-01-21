@@ -8,3 +8,4 @@
   - 데브니티 회고 with Jamboard
 - React 프로젝트 설정하기
   - [순수(?) 리액트 앱에 webpack 설정하기 (without CRA)](https://365kim.tistory.com/147?category=443943)
+  - [Webpack으로 React + TypeScript + Styled Component + Storybook 세팅하기](https://yujo11.github.io/React/React-TS-Webpack-%EC%84%B8%ED%8C%85/)
