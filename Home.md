@@ -6,4 +6,5 @@
   - [setState를 Promise로 비동기 처리 한 이유](https://github.com/prgrms-web-devcourse/Team_BbungCles_Devnity_FE/pull/113#discussion_r771034448)
   - 이모션 클래스이름 휴먼 리더블하게 바꾸는 방법 (feat. babel, webpack, typescript, emotion)
   - 데브니티 회고 with Jamboard
-
+- React 프로젝트 설정하기
+  - [순수(?) 리액트 앱에 webpack 설정하기 (without CRA)](https://365kim.tistory.com/147?category=443943)
