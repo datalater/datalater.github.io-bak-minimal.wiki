@@ -1,4 +1,4 @@
-블로그 글감
+## 블로그 글감
 
 - 데브니티 프로젝트
   - NPM 말고 Yarn 쓰도록 규칙 추가하기 (NPM 말그 Yarn 쓰르그... 흐쓸튼드....)
@@ -10,3 +10,7 @@
   - [순수(?) 리액트 앱에 webpack 설정하기 (without CRA)](https://365kim.tistory.com/147?category=443943)
   - [Webpack으로 React + TypeScript + Styled Component + Storybook 세팅하기](https://yujo11.github.io/React/React-TS-Webpack-%EC%84%B8%ED%8C%85/)
   - [tsconfig에서 경로 별칭은 설정 파일을 따로 분리하기](https://github.com/datalater/WEB25-JustUs/blob/main/frontend/tsconfig.paths.json)
+
+## 블로그 커스터마이징
+
+- [하얀눈길 - Chirpy 테마 커스터마이징](https://www.irgroup.org/posts/Chirpy-%ED%85%8C%EB%A7%88-%EC%BB%A4%EC%8A%A4%ED%84%B0%EB%A7%88%EC%9D%B4%EC%A7%95/)
