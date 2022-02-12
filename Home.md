@@ -1,3 +1,8 @@
+## 블로그 쓰는 법
+
+- 대화체 쓰기
+  - 종립님의 [블로그](https://johngrib.github.io/wiki/clojure/study-01/#fnref:programming-clojure-121)를 보면 "~라고 한다", "살펴보자"와 같이 대화하듯이 쓴다. 그러다 보니 읽는 독자도 자연스럽게 대화하듯이 읽힌다.
+
 ## 블로그 글감
 
 - 데브니티 프로젝트
