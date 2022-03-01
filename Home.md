@@ -15,6 +15,7 @@
   - [순수(?) 리액트 앱에 webpack 설정하기 (without CRA)](https://365kim.tistory.com/147?category=443943)
   - [Webpack으로 React + TypeScript + Styled Component + Storybook 세팅하기](https://yujo11.github.io/React/React-TS-Webpack-%EC%84%B8%ED%8C%85/)
   - [tsconfig에서 경로 별칭은 설정 파일을 따로 분리하기](https://github.com/datalater/WEB25-JustUs/blob/main/frontend/tsconfig.paths.json)
+- Semantic HTML: [MDN에서 지정해준 주요 시맨틱 엘리먼트](https://developer.mozilla.org/en-US/docs/Glossary/Semantics)
 
 ## 블로그 커스터마이징
 
