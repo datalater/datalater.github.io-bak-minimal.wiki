@@ -19,7 +19,9 @@
 
 ## 블로그 커스터마이징
 
+- [디자인 너무 멋진데](https://www.patterns.dev/posts/observer-pattern/)
 - [하얀눈길 - Chirpy 테마 커스터마이징](https://www.irgroup.org/posts/Chirpy-%ED%85%8C%EB%A7%88-%EC%BB%A4%EC%8A%A4%ED%84%B0%EB%A7%88%EC%9D%B4%EC%A7%95/)
 - 코드 블록(fenced code block)만 다크모드로 적용하고 싶다
 - ascii-art 
 - https://johngrib.github.io/wiki/SOLID/ - mermaid인가?
+
